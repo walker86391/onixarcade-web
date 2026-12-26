@@ -3,26 +3,296 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ONIX-ARCADE — 45+ Games in One Free Windows Desktop Launcher</title>
-    <meta name="description" content="Play 45+ games including GTA V Enhanced, RDR, GTA IV, San Andreas, Forza Horizon 2, NFS Most Wanted, Rocket League, Among Us, Minecraft & more. Free forever, play-only fullscreen, controller support, auto hardware tuning, zero bloat." />
-    <meta property="og:title" content="ONIX-ARCADE — 45+ Games in One Free Windows Desktop Launcher" />
-    <meta property="og:description" content="45+ games in one fast Windows launcher. Free forever, play-only fullscreen, Xbox/PS4/PS5 controller support, automatic FPS tuning, and synced stats." />
+    <title>ONIX-ARCADE — 46+ Games. One Free Windows Desktop Launcher.</title>
+    <meta name="description" content="Enter the Onix-Arcade gaming universe. 46+ games including GTA V Enhanced, Red Dead Redemption, GTA IV, F1 Race, Forza Horizon 2, Hollow Knight, Rocket League & more — 100% free, 5 profiles, Top 15 leaderboard, 22 animated avatar borders, zero subscriptions." />
+    <meta property="og:title" content="ONIX-ARCADE — 46+ Games. One Free Windows Desktop Launcher." />
+    <meta property="og:description" content="46+ playable classics & modern 3D games in one console-grade Windows launcher. Free forever." />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/games/hero-keyart.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-BkBfyAoR.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Yi-c51D3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/cosmetics.css" />
+    <link rel="stylesheet" href="/styles.css" />
   </head>
-  <body class="bg-[#050505] text-[#f5f2ee] antialiased selection:bg-[#b83238] selection:text-white">
-    <div id="root"></div>
-      <script>
+  <body>
+    <!-- Scroll Progress Rail -->
+    <div class="scroll-rail" aria-hidden="true"><div id="scroll-rail-fill" class="scroll-rail-fill"></div></div>
+
+    <!-- Act 1: Obsidian Vault Shutter Intro -->
+    <div id="vault-shutter" class="vault-shutter" aria-hidden="true">
+      <div class="shutter-blade top"></div>
+      <div class="shutter-seam"></div>
+      <div class="shutter-blade bottom"></div>
+    </div>
+
+    <!-- Floating Navigation -->
+    <div class="nav-wrap">
+      <header id="nav-bar" class="nav-bar">
+        <a href="#top" class="brand-link">
+          <img src="/assets/games/logo.png" alt="Onix-Arcade" class="brand-logo" />
+          <span class="brand-name">ONIX-ARCADE</span>
+          <span class="brand-sep" aria-hidden="true"></span>
+          <span class="brand-tag">walker86391</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#universe">Showcase</a>
+          <a href="#library">46+ Games</a>
+          <a href="#profiles">Profiles</a>
+          <a href="#leaderboard">Leaderboard</a>
+          <a href="#film">Launch Film</a>
+          <a href="#architecture">How It Works</a>
+        </nav>
+        <button type="button" class="nav-cta" data-open-download>Download Free</button>
+      </header>
+    </div>
+
+    <main id="top">
+      <!-- ACT 1 — CINEMATIC HERO -->
+      <section class="hero" aria-label="Onix-Arcade Hero">
+        <div class="hero-media">
+          <img id="hero-img" src="/assets/games/hero-keyart.jpg" alt="Onix-Arcade Gaming Universe" class="hero-img" />
+          <div class="hero-vignette"></div>
+        </div>
+        <div class="hero-inner">
+          <div class="hero-kicker">Windows 10 / 11 · Free Forever · No Subscriptions</div>
+          <div class="hero-title-mask">
+            <h1 class="hero-title">ONIX<span class="accent">-</span>ARCADE</h1>
+          </div>
+          <p class="hero-sub">
+            46+ playable classics and modern 3D titles unified in one console-grade desktop launcher.
+            Your PC runs every frame — play-only fullscreen, Xbox/PS4/PS5 controllers, 5 profiles, and a live Top 15 leaderboard.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn-primary magnetic" data-open-download>
+              <span>Download Now</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <span class="dl-counter" aria-live="polite">
+              <span class="dl-dot" aria-hidden="true"></span>
+              <span class="dl-counter-text">Loading downloads…</span>
+            </span>
+            <a href="#library" class="btn-ghost">Explore 46+ Games</a>
+          </div>
+          <div class="hero-meta-strip">
+            <div class="hero-stat"><strong>46+</strong><span>Playable Titles</span></div>
+            <div class="hero-stat"><strong>$0</strong><span>Monthly Rent</span></div>
+            <div class="hero-stat"><strong>5×</strong><span>Profiles / Login</span></div>
+            <div class="hero-stat"><strong>22</strong><span>Animated Borders</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT 2 — PINNED SCROLL-STORYTELLING UNIVERSE REEL -->
+      <section id="universe" class="universe-section" aria-label="Featured Worlds">
+        <div class="universe-pin" id="universe-pin">
+          <div class="universe-head">
+            <div>
+              <span class="eyebrow">01 · Featured Worlds</span>
+              <h2 class="display-h2">Scroll Through The Vault.</h2>
+            </div>
+            <div class="universe-counter"><strong id="universe-idx">01</strong> / 06</div>
+          </div>
+          <div class="universe-track" id="universe-track"></div>
+        </div>
+      </section>
+
+      <!-- ACT 3 — INTERACTIVE 46-GAME VAULT -->
+      <section id="library" class="section" aria-label="Game Vault">
+        <div class="container">
+          <div data-reveal>
+            <span class="eyebrow">02 · The Full Vault</span>
+            <h2 class="display-h2">46+ Games. Zero Bloat.</h2>
+            <p class="lead">
+              Every series aligned in order, tagged cleanly with Online/Offline, Multiplayer, Graphics, Best Performing, and golden Developer's Fav badges. Click any plate to expand its showcase.
+            </p>
+          </div>
+          <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter games">
+            <button type="button" class="filter-pill active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="devfav">Dev Fav</button>
+            <button type="button" class="filter-pill" data-filter="best">Best Performing</button>
+            <button type="button" class="filter-pill" data-filter="offline">Offline</button>
+            <button type="button" class="filter-pill" data-filter="multiplayer">Multiplayer</button>
+            <button type="button" class="filter-pill" data-filter="racing">Racing</button>
+            <span class="vault-count" id="vault-count">46 titles</span>
+          </div>
+          <div class="vault-grid" id="vault-grid"></div>
+          <div class="vault-expand-wrap">
+            <button type="button" id="vault-expand-btn" class="btn-ghost">Show All 46 Titles</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="world-seam" aria-hidden="true"></div>
+
+      <!-- ACT 4 — INTERACTIVE 5-PROFILE IDENTITY DECK -->
+      <section id="profiles" class="profiles-world" aria-label="Profile Identities">
+        <div class="profiles-bg" id="profiles-bg" style="background-image:url('/assets/games/profiles-bg.jpg');"></div>
+        <div class="profiles-bg-overlay"></div>
+        <div class="profiles-inner">
+          <div data-reveal>
+            <span class="eyebrow" style="justify-content:center;">03 · Identity System</span>
+            <h2 class="display-h2">One Login. Five Identities.</h2>
+            <p class="lead" style="margin-inline:auto;">
+              Separate favourites, stats, custom backgrounds, dual avatars, and portable <code>.onixsave</code> backups on one shared disk cache. Click a profile or preview a live animated avatar environment below.
+            </p>
+          </div>
+          <div class="profiles-deck" id="profiles-deck"></div>
+          <div class="border-switcher" id="border-switcher" role="tablist" aria-label="Preview animated avatar border"></div>
+        </div>
+      </section>
+
+      <!-- ACT 5 — LIVE TOP 15 LEADERBOARD -->
+      <section id="leaderboard" class="section" aria-label="Live Leaderboard">
+        <div class="container">
+          <div data-reveal>
+            <span class="eyebrow">04 · Global Standings</span>
+            <h2 class="display-h2">Top 15 Leaderboard.</h2>
+            <p class="lead">
+              Live rankings streamed from Supabase. Hold #1 Gold, #2 Silver, or #3 Bronze to wear an exclusive crown ring across both the leaderboard and your Home screen.
+            </p>
+          </div>
+          <div class="lb-list" id="lb-list"></div>
+          <p class="lb-note" id="lb-note">Connecting to live Supabase leaderboard…</p>
+        </div>
+      </section>
+
+      <!-- ACT 6 — LAUNCH FILM & ARCHITECTURE -->
+      <section id="film" class="section" aria-label="Launch Film">
+        <div class="container film-grid">
+          <div class="film-frame" data-reveal>
+            <video id="launch-video" src="/assets/onix-commercial.mp4" poster="/assets/games/f1race-bg.jpg" controls playsinline muted loop preload="metadata"></video>
+          </div>
+          <div data-reveal>
+            <span class="eyebrow">05 · Launch Film</span>
+            <h2 class="display-h2">Built For Gamers With Real Laptops.</h2>
+            <p class="lead">
+              Rendered natively with Nakkash. No fake cinematic CGI — real titles, real frames, and honest performance tuned to the PC sitting on your desk.
+            </p>
+            <div class="film-points">
+              <div class="film-point"><strong>Play-only fullscreen</strong><span>Clutter, banners, and distracting social/creator links are stripped automatically.</span></div>
+              <div class="film-point"><strong>Space-efficient shared cache</strong><span>5 profiles share 1 cached game download while swapping saves automatically.</span></div>
+              <div class="film-point"><strong>Auto hardware tuning</strong><span>Detects your GPU, CPU, and RAM once — picks Eco, High, or Ultra automatically.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="architecture" class="section" aria-label="How It Works">
+        <div class="container" data-reveal>
+          <span class="eyebrow">06 · Architecture</span>
+          <h2 class="display-h2">Why Players Switch To Onix-Arcade.</h2>
+          <div class="arch-tabs" id="arch-tabs" role="tablist">
+            <button type="button" class="arch-tab active" data-arch="onix">Onix-Arcade</button>
+            <button type="button" class="arch-tab" data-arch="cloud">Cloud Rental</button>
+            <button type="button" class="arch-tab" data-arch="store">Traditional Store</button>
+          </div>
+          <div class="arch-panel" id="arch-panel"></div>
+        </div>
+      </section>
+
+      <!-- ACT 7 — DOWNLOAD GATE & FAQ -->
+      <section id="download" class="section" aria-label="Download Onix-Arcade">
+        <div class="container">
+          <div class="cta-plate" data-reveal>
+            <span class="eyebrow" style="justify-content:center;">07 · Enter The Vault</span>
+            <h2 class="display-h2" style="margin-top:12px;">Play Tonight. Pay Nothing.</h2>
+            <p class="lead" style="margin-inline:auto;">
+              One clean Windows installer for 46+ games, 5 profiles, 22 animated borders, controller support, and safe local saves in <code>%LOCALAPPDATA%\Onix-Arcade</code>.
+            </p>
+            <div class="cta-actions">
+              <button type="button" class="btn-primary magnetic" data-open-download>
+                <span>Download Onix-Arcade</span>
+                <span aria-hidden="true">↓</span>
+              </button>
+              <span class="dl-counter" aria-live="polite">
+                <span class="dl-dot" aria-hidden="true"></span>
+                <span class="dl-counter-text">Loading downloads…</span>
+              </span>
+            </div>
+            <p style="margin-top:16px;font-family:var(--font-mono);font-size:11.5px;color:#8c867e;">Windows 10 / 11 · ~336 MB · Free Forever</p>
+          </div>
+
+          <div style="margin-top:88px;" data-reveal>
+            <span class="eyebrow">08 · FAQ</span>
+            <h2 class="display-h2">Straight Answers.</h2>
+            <div class="faq-list" id="faq-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <img src="/assets/games/logo.png" alt="" style="width:20px;height:20px;border-radius:4px;" />
+          <strong style="font-family:var(--font-display);font-size:18px;letter-spacing:0.06em;color:var(--ink);">ONIX-ARCADE</strong>
+          <span>© 2026 walker86391</span>
+        </div>
+        <div class="footer-links">
+          <a href="#universe">Showcase</a>
+          <a href="#library">46+ Games</a>
+          <a href="#profiles">Profiles</a>
+          <a href="#leaderboard">Leaderboard</a>
+          <a href="#architecture">How It Works</a>
+          <a href="#download">Download</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Expanding Game Showcase Modal -->
+    <div id="game-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="gm-title">
+      <div class="modal-card">
+        <button type="button" class="modal-close" id="gm-close" aria-label="Close">×</button>
+        <div class="modal-hero"><img id="gm-img" src="" alt="" /></div>
+        <div class="modal-body">
+          <h3 id="gm-title" class="modal-title"></h3>
+          <div id="gm-pills" class="modal-pills"></div>
+          <p id="gm-desc" class="modal-desc"></p>
+          <div class="modal-meta">
+            <div>Released<strong id="gm-year"></strong></div>
+            <div>Engine<strong id="gm-eng"></strong></div>
+            <div>Play Mode<strong id="gm-mode"></strong></div>
+            <div>Graphics<strong id="gm-gfx"></strong></div>
+          </div>
+          <div class="modal-foot">
+            <button type="button" class="btn-primary magnetic" data-open-download>Launch in Onix-Arcade →</button>
+            <button type="button" class="btn-ghost" id="gm-prev">← Prev</button>
+            <button type="button" class="btn-ghost" id="gm-next">Next →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Windows SmartScreen Guide Modal -->
+    <div id="smart-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="sm-title">
+      <div class="modal-card smart-card">
+        <button type="button" class="modal-close" id="sm-close" aria-label="Close">×</button>
+        <span class="eyebrow" style="color:#60a5fa;">Windows SmartScreen Note</span>
+        <h3 id="sm-title" class="modal-title" style="margin-top:8px;font-size:38px;">Your Download Is Starting.</h3>
+        <p class="modal-desc">
+          Because Onix-Arcade is an independent free release without an expensive code-signing certificate yet, Windows Defender SmartScreen may display a blue <strong>"Windows protected your PC"</strong> screen.
+        </p>
+        <div class="smart-step">
+          <strong>1.</strong> Click <u>More info</u> on the blue popup.<br />
+          <strong>2.</strong> Click <strong>Run anyway</strong> to launch the installer.
+        </div>
+        <div class="modal-foot" style="margin-top:20px;">
+          <a id="sm-dl-link" href="https://github.com/walker86391/onix-arcade-releases/releases/download/v1.0.0/Onix-Arcade-Setup.exe" download="Onix-Arcade-Setup.exe" class="btn-primary">Download Again ↓</a>
+          <button type="button" class="btn-ghost" id="sm-done">Got it</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
     <script defer src="/_vercel/insights/script.js"></script>
-    <script defer src="/download-counter.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+    <script src="/games-data.js" defer></script>
+    <script src="/cosmetics.js" defer></script>
+    <script src="/app.js" defer></script>
   </body>
 </html>
-
-
