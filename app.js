@@ -7,6 +7,7 @@
   const SB_KEY = 'sb_publishable_SKTOnpnFxRdyhe5p1Hmw6w_nWLUJpTu';
   const SESSION_DL_KEY = 'onix_dl_counted_v1';
   const CACHE_DL_KEY = 'onix_dl_cached_count';
+  const PRIOR_DOWNLOADS_OFFSET = 32; // Prior downloads before v1.0.0 asset was replaced with --clobber
 
   const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const games = Array.isArray(window.ONIX_GAMES) ? window.ONIX_GAMES : [];
@@ -555,8 +556,9 @@
       const data = await res.json();
       const exe = (data.assets || []).find((a) => /Onix-Arcade-Setup\.exe/i.test(a.name || '')) || (data.assets || [])[0];
       if (exe && typeof exe.download_count === 'number') {
+        const liveTotal = PRIOR_DOWNLOADS_OFFSET + exe.download_count;
         const bumped = sessionStorage.getItem(SESSION_DL_KEY) === '1' ? 1 : 0;
-        dlCount = Math.max(exe.download_count, (dlCount || 0) >= exe.download_count ? exe.download_count + bumped : exe.download_count);
+        dlCount = Math.max(liveTotal, (dlCount || 0) >= liveTotal ? liveTotal + bumped : liveTotal);
         try { localStorage.setItem(CACHE_DL_KEY, String(dlCount)); } catch {}
         updateDlText();
       }
