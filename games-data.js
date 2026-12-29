@@ -712,5 +712,47 @@ window.ONIX_GAMES = [
     "bestPerforming": false,
     "devFav": false,
     "image": "assets/games/prisonescape2-bg.jpg"
+  },
+  {
+    "id": "soradrift",
+    "title": "SORA DRIFT",
+    "subtitle": "Anime sky skateboarding · WebGL",
+    "description": "Carve, slide, and kickflip under a painted sunset sky across six winding roads — race a rival or glide above the clouds on a glowing skateboard.",
+    "released": "2026",
+    "sourceBadge": "WebGL",
+    "playMode": "online",
+    "multiplayer": false,
+    "graphics": "good",
+    "bestPerforming": false,
+    "devFav": false,
+    "image": "assets/games/soradrift-bg.jpg"
+  },
+  {
+    "id": "worldnightride",
+    "title": "WORLD NIGHT RIDE",
+    "subtitle": "Real-map night superbike riding · WebGL",
+    "description": "Tear down real-map highways at night on a roaring superbike through Taipei, Hong Kong, Bangkok, Shanghai, Kuala Lumpur, Seoul, and London with live lighting.",
+    "released": "2026",
+    "sourceBadge": "WebGL",
+    "playMode": "online",
+    "multiplayer": false,
+    "graphics": "good",
+    "bestPerforming": false,
+    "devFav": false,
+    "image": "assets/games/worldnightride-bg.jpg"
+  },
+  {
+    "id": "flypieter",
+    "title": "FLY PIETER 2.0",
+    "subtitle": "MMO 3D flight sim · Three.js",
+    "description": "Take off instantly in a free-to-play multiplayer 3D flight sim — pilot a Cessna 172, F-16, A-10 Warthog, Apache, or Airbus A320 over carriers, castles, and mountains.",
+    "released": "2026",
+    "sourceBadge": "WebGL",
+    "playMode": "online",
+    "multiplayer": true,
+    "graphics": "good",
+    "bestPerforming": false,
+    "devFav": false,
+    "image": "assets/games/flypieter-bg.jpg"
   }
 ];
