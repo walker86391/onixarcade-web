@@ -311,22 +311,8 @@
         var errDesc = hashParams.get('error_description') || searchParams.get('error_description');
 
         if (err || errCode) {
-          var card = document.getElementById('verify-card');
-          card.classList.add('is-error');
-          document.getElementById('icon-ok').setAttribute('hidden', '');
-          document.getElementById('icon-ok').style.display = 'none';
-          document.getElementById('icon-err').removeAttribute('hidden');
-          document.getElementById('icon-err').style.display = 'block';
-          document.getElementById('verify-kicker').textContent = 'Verification Issue';
-          document.getElementById('verify-title').textContent = 'Link Expired or Invalid';
-          var message = errDesc
-            ? errDesc.replace(/\+/g, ' ')
-            : 'This confirmation link may have expired or already been used.';
-          document.getElementById('verify-lead').textContent = message;
-          document.getElementById('verify-steps').innerHTML =
-            '<div><span class="step-num">01</span><span>Open <strong>Onix-Arcade</strong> and try signing in — if your email was already verified, it will work right away.</span></div>' +
-            '<div><span class="step-num">02</span><span>If not, request a new confirmation link or contact support.</span></div>';
-          document.title = 'Verification Issue — ONIX-ARCADE';
+          window.location.replace('/email-expired' + window.location.search + window.location.hash);
+          return;
         }
 
         // Remove sensitive auth tokens/hashes from the address bar and browser history.

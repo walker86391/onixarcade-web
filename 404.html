@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — Page Not Found | ONIX-ARCADE</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/assets/games/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: #05070b;
+        color: #f4f6fb;
+        font-family: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 28px 20px;
+        overflow-x: hidden;
+      }
+
+      .backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        background:
+          radial-gradient(65% 55% at 50% 42%, rgba(30, 41, 74, 0.36) 0%, rgba(5, 7, 11, 0.95) 72%),
+          url("/assets/games/hero-keyart.jpg") center / cover no-repeat;
+        filter: saturate(0.45) brightness(0.36);
+        transform: scale(1.03);
+        pointer-events: none;
+      }
+
+      .backdrop::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(5, 7, 11, 0.76) 0%, rgba(5, 7, 11, 0.94) 100%);
+      }
+
+      .brand-top {
+        position: relative;
+        z-index: 1;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 24px;
+        text-decoration: none;
+        color: #f8fafc;
+      }
+
+      .brand-top img {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        object-fit: cover;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      }
+
+      .brand-top span {
+        font-family: "Big Shoulders Display", sans-serif;
+        font-size: 28px;
+        font-weight: 900;
+        letter-spacing: 0.08em;
+      }
+
+      .card {
+        position: relative;
+        z-index: 1;
+        width: min(520px, 100%);
+        padding: 46px 38px 38px;
+        border-radius: 26px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: linear-gradient(165deg, rgba(16, 20, 32, 0.9) 0%, rgba(8, 10, 16, 0.95) 100%);
+        box-shadow:
+          0 34px 90px rgba(0, 0, 0, 0.72),
+          inset 0 1px 0 rgba(255, 255, 255, 0.16);
+        backdrop-filter: blur(22px) saturate(140%);
+        -webkit-backdrop-filter: blur(22px) saturate(140%);
+        text-align: center;
+      }
+
+      .code-404 {
+        font-family: "Big Shoulders Display", sans-serif;
+        font-size: clamp(92px, 18vw, 136px);
+        font-weight: 900;
+        line-height: 0.86;
+        letter-spacing: 0.03em;
+        margin: 0 0 12px;
+        background: linear-gradient(180deg, #ffffff 10%, #64748b 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      .kicker {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: #60a5fa;
+        margin-bottom: 10px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-family: "Big Shoulders Display", sans-serif;
+        font-size: clamp(32px, 5vw, 42px);
+        font-weight: 900;
+        line-height: 1;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        color: #ffffff;
+      }
+
+      .lead {
+        margin: 0 auto 28px;
+        max-width: 390px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: rgba(203, 213, 225, 0.84);
+      }
+
+      .path-pill {
+        display: inline-block;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        margin: 0 auto 24px;
+        padding: 5px 12px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.05);
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11.5px;
+        color: rgba(226, 232, 240, 0.78);
+      }
+
+      .actions {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        height: 46px;
+        padding: 0 22px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+      }
+
+      .btn-primary {
+        background: #ffffff;
+        color: #05070b;
+        border: 1px solid #ffffff;
+      }
+
+      .btn-primary:hover {
+        background: #e2e8f0;
+      }
+
+      .btn-secondary {
+        background: rgba(255, 255, 255, 0.07);
+        color: #f8fafc;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.14);
+        border-color: rgba(255, 255, 255, 0.36);
+      }
+
+      @media (max-width: 480px) {
+        .card {
+          padding: 36px 24px 30px;
+        }
+        .actions .btn {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true"></div>
+
+    <a class="brand-top" href="/">
+      <img src="/assets/games/logo.png" alt="Onix-Arcade" />
+      <span>ONIX-ARCADE</span>
+    </a>
+
+    <main class="card">
+      <div class="code-404" aria-hidden="true">404</div>
+      <div class="kicker">Route Not Found</div>
+      <h1>Lost Off The Map</h1>
+      <p class="lead">
+        This page doesn&rsquo;t exist or may have moved. Head back home or grab the latest Windows launcher.
+      </p>
+      <div id="missing-path" class="path-pill" hidden></div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="/">Back to Onix-Arcade</a>
+        <a
+          class="btn btn-secondary"
+          href="https://github.com/walker86391/onix-arcade-releases/releases/download/v1.0.0/Onix-Arcade-Setup.exe"
+          download="Onix-Arcade-Setup.exe"
+        >Download Launcher</a>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        var p = window.location.pathname || '';
+        if (p && p !== '/404' && p !== '/404.html') {
+          var el = document.getElementById('missing-path');
+          el.textContent = p;
+          el.hidden = false;
+        }
+      })();
+    </script>
+  </body>
+</html>

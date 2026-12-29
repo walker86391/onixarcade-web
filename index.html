@@ -15,6 +15,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/cosmetics.css" />
     <link rel="stylesheet" href="/styles.css" />
+    <script>
+      (function () {
+        var raw = (window.location.search || '') + '&' + (window.location.hash ? window.location.hash.slice(1) : '');
+        if (!raw || raw === '&') return;
+        if (/(?:^|[?&])(error|error_code|error_description)=/i.test(raw)) {
+          window.location.replace('/email-expired' + window.location.search + window.location.hash);
+          return;
+        }
+        if (/(?:^|[?&])(access_token|type=signup|type=email_change)=/i.test(raw)) {
+          window.location.replace('/verifyverifyed' + window.location.search + window.location.hash);
+        }
+      })();
+    </script>
   </head>
   <body>
     <!-- Scroll Progress Rail -->
