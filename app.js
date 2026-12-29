@@ -3,8 +3,8 @@
 
   const DOWNLOAD_URL = 'https://github.com/walker86391/onix-arcade-releases/releases/download/v1.0.0/Onix-Arcade-Setup.exe';
   const RELEASE_API = 'https://api.github.com/repos/walker86391/onix-arcade-releases/releases/tags/v1.0.0';
-  const SB_URL = 'https://srwtibaayqvsztlmlfja.supabase.co';
-  const SB_KEY = 'sb_publishable_YwaSiqxnsmgkVcTXcLkHzA_Iuy6Upy0';
+  const SB_URL = 'https://pvyubisvblpyhxhrojeu.supabase.co';
+  const SB_KEY = 'sb_publishable_SKTOnpnFxRdyhe5p1Hmw6w_nWLUJpTu';
   const SESSION_DL_KEY = 'onix_dl_counted_v1';
   const CACHE_DL_KEY = 'onix_dl_cached_count';
 
