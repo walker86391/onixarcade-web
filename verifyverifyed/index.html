@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Verified — ONIX-ARCADE</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/assets/games/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: #05070b;
+        color: #f4f6fb;
+        font-family: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 28px 20px;
+        overflow-x: hidden;
+      }
+
+      .backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        background:
+          radial-gradient(65% 55% at 50% 42%, rgba(20, 42, 74, 0.42) 0%, rgba(5, 7, 11, 0.94) 72%),
+          url("/assets/games/hero-keyart.jpg") center / cover no-repeat;
+        filter: saturate(0.75) brightness(0.55);
+        transform: scale(1.03);
+        pointer-events: none;
+      }
+
+      .backdrop::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(5, 7, 11, 0.72) 0%, rgba(5, 7, 11, 0.92) 100%);
+      }
+
+      .brand-top {
+        position: relative;
+        z-index: 1;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 24px;
+        text-decoration: none;
+        color: #f8fafc;
+      }
+
+      .brand-top img {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        object-fit: cover;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      }
+
+      .brand-top span {
+        font-family: "Big Shoulders Display", sans-serif;
+        font-size: 28px;
+        font-weight: 900;
+        letter-spacing: 0.08em;
+      }
+
+      .card {
+        position: relative;
+        z-index: 1;
+        width: min(520px, 100%);
+        padding: 44px 38px 36px;
+        border-radius: 26px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: linear-gradient(165deg, rgba(18, 24, 38, 0.88) 0%, rgba(8, 11, 18, 0.94) 100%);
+        box-shadow:
+          0 34px 90px rgba(0, 0, 0, 0.68),
+          inset 0 1px 0 rgba(255, 255, 255, 0.18);
+        backdrop-filter: blur(22px) saturate(140%);
+        -webkit-backdrop-filter: blur(22px) saturate(140%);
+        text-align: center;
+      }
+
+      .status-badge {
+        width: 72px;
+        height: 72px;
+        margin: 0 auto 22px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(34, 197, 94, 0.14);
+        border: 1.5px solid rgba(74, 222, 128, 0.58);
+        color: #4ade80;
+        box-shadow: 0 0 36px rgba(34, 197, 94, 0.28);
+      }
+
+      .card.is-error .status-badge {
+        background: rgba(239, 68, 68, 0.14);
+        border-color: rgba(248, 113, 113, 0.6);
+        color: #f87171;
+        box-shadow: 0 0 36px rgba(239, 68, 68, 0.24);
+      }
+
+      .status-badge svg {
+        width: 34px;
+        height: 34px;
+      }
+
+      .status-badge svg[hidden] {
+        display: none !important;
+      }
+
+      .kicker {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: #4ade80;
+        margin-bottom: 10px;
+      }
+
+      .card.is-error .kicker {
+        color: #f87171;
+      }
+
+      h1 {
+        margin: 0 0 14px;
+        font-family: "Big Shoulders Display", sans-serif;
+        font-size: clamp(38px, 6vw, 52px);
+        font-weight: 900;
+        line-height: 0.98;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        color: #ffffff;
+      }
+
+      .lead {
+        margin: 0 auto 22px;
+        max-width: 410px;
+        font-size: 15.5px;
+        line-height: 1.6;
+        color: rgba(226, 232, 240, 0.84);
+      }
+
+      .steps {
+        margin: 0 0 28px;
+        padding: 16px 18px;
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.04);
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 13.5px;
+        color: rgba(226, 232, 240, 0.88);
+      }
+
+      .steps div {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+      }
+
+      .step-num {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        font-weight: 600;
+        color: #60a5fa;
+        flex: 0 0 auto;
+      }
+
+      .actions {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        height: 46px;
+        padding: 0 22px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+        transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+      }
+
+      .btn-primary {
+        background: #ffffff;
+        color: #05070b;
+        border: 1px solid #ffffff;
+      }
+
+      .btn-primary:hover {
+        background: #e2e8f0;
+      }
+
+      .btn-secondary {
+        background: rgba(255, 255, 255, 0.07);
+        color: #f8fafc;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.14);
+        border-color: rgba(255, 255, 255, 0.36);
+      }
+
+      .footnote {
+        margin: 22px 0 0;
+        font-size: 12px;
+        color: rgba(148, 163, 184, 0.78);
+      }
+
+      @media (max-width: 480px) {
+        .card {
+          padding: 36px 24px 30px;
+        }
+        .actions .btn {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true"></div>
+
+    <a class="brand-top" href="/">
+      <img src="/assets/games/logo.png" alt="Onix-Arcade" />
+      <span>ONIX-ARCADE</span>
+    </a>
+
+    <main id="verify-card" class="card" role="status" aria-live="polite">
+      <div id="status-badge" class="status-badge" aria-hidden="true">
+        <svg id="icon-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 6 9 17l-5-5" />
+        </svg>
+        <svg id="icon-err" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" hidden>
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 8v4" />
+          <path d="M12 16h.01" />
+        </svg>
+      </div>
+
+      <div id="verify-kicker" class="kicker">Account Confirmed</div>
+      <h1 id="verify-title">Email Verified</h1>
+      <p id="verify-lead" class="lead">
+        Your email address is verified. Return to the Onix-Arcade launcher and try signing in again.
+      </p>
+
+      <div id="verify-steps" class="steps">
+        <div><span class="step-num">01</span><span>Close this browser tab.</span></div>
+        <div><span class="step-num">02</span><span>Open <strong>Onix-Arcade</strong> on your PC.</span></div>
+        <div><span class="step-num">03</span><span>Click <strong>Back to sign in</strong> and log in with your email and password.</span></div>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="/">Back to Onix-Arcade</a>
+        <a
+          class="btn btn-secondary"
+          href="https://github.com/walker86391/onix-arcade-releases/releases/download/v1.0.0/Onix-Arcade-Setup.exe"
+          download="Onix-Arcade-Setup.exe"
+        >Download Launcher</a>
+      </div>
+
+      <p class="footnote">You can safely close this tab after returning to the app.</p>
+    </main>
+
+    <script>
+      (function () {
+        var searchParams = new URLSearchParams(window.location.search || '');
+        var hashRaw = window.location.hash ? window.location.hash.slice(1) : '';
+        var hashParams = new URLSearchParams(hashRaw);
+
+        var err = hashParams.get('error') || searchParams.get('error');
+        var errCode = hashParams.get('error_code') || searchParams.get('error_code');
+        var errDesc = hashParams.get('error_description') || searchParams.get('error_description');
+
+        if (err || errCode) {
+          var card = document.getElementById('verify-card');
+          card.classList.add('is-error');
+          document.getElementById('icon-ok').setAttribute('hidden', '');
+          document.getElementById('icon-ok').style.display = 'none';
+          document.getElementById('icon-err').removeAttribute('hidden');
+          document.getElementById('icon-err').style.display = 'block';
+          document.getElementById('verify-kicker').textContent = 'Verification Issue';
+          document.getElementById('verify-title').textContent = 'Link Expired or Invalid';
+          var message = errDesc
+            ? errDesc.replace(/\+/g, ' ')
+            : 'This confirmation link may have expired or already been used.';
+          document.getElementById('verify-lead').textContent = message;
+          document.getElementById('verify-steps').innerHTML =
+            '<div><span class="step-num">01</span><span>Open <strong>Onix-Arcade</strong> and try signing in — if your email was already verified, it will work right away.</span></div>' +
+            '<div><span class="step-num">02</span><span>If not, request a new confirmation link or contact support.</span></div>';
+          document.title = 'Verification Issue — ONIX-ARCADE';
+        }
+
+        // Remove sensitive auth tokens/hashes from the address bar and browser history.
+        if (window.location.hash || window.location.search) {
+          try {
+            window.history.replaceState(null, document.title, window.location.pathname);
+          } catch (e) {}
+        }
+      })();
+    </script>
+  </body>
+</html>
