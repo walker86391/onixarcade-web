@@ -452,7 +452,7 @@
       summary: 'Your own GPU renders every frame cleanly inside a play-only fullscreen Windows app. 5 profiles share 1 cached download, saving massive disk space with zero monthly subscription.',
       metrics: [
         { label: 'Monthly Price', val: '$0 / mo', note: 'No rented cloud GPUs', hi: true },
-        { label: 'Game Library', val: '46+ Games', note: 'Aligned series & live tags', hi: true },
+        { label: 'Game Library', val: '54 Games', note: 'Aligned series & live tags', hi: true },
         { label: 'Storage Strategy', val: 'Shared Cache', note: 'Safe in %LOCALAPPDATA%' },
       ],
     },
