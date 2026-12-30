@@ -754,5 +754,20 @@ window.ONIX_GAMES = [
     "bestPerforming": false,
     "devFav": false,
     "image": "assets/games/flypieter-bg.jpg"
+  },
+  {
+    "id": "rave34",
+    "title": "RAVE34",
+    "subtitle": "BMW winter night drift · WebGL",
+    "description": "Throw a classic BMW E34 sideways down a snow-packed forest road in the dead of a winter blizzard — realistic drift physics, endless rally, stages, and zero ads.",
+    "released": "2026",
+    "sourceBadge": "WebGL",
+    "playMode": "online",
+    "multiplayer": false,
+    "graphics": "good",
+    "bestPerforming": false,
+    "devFav": true,
+    "realistic": true,
+    "image": "assets/games/rave34-bg.jpg"
   }
 ];

@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  const DOWNLOAD_URL = 'https://github.com/walker86391/onix-arcade-releases/releases/download/v1.0.0/Onix-Arcade-Setup.exe';
-  const RELEASE_API = 'https://api.github.com/repos/walker86391/onix-arcade-releases/releases/tags/v1.0.0';
+  const DOWNLOAD_URL = 'https://github.com/walker86391/onix-arcade-releases/releases/latest/download/Onix-Arcade-Setup.exe';
+  const RELEASE_API = 'https://api.github.com/repos/walker86391/onix-arcade-releases/releases';
   const SB_URL = 'https://pvyubisvblpyhxhrojeu.supabase.co';
   const SB_KEY = 'sb_publishable_SKTOnpnFxRdyhe5p1Hmw6w_nWLUJpTu';
   const SESSION_DL_KEY = 'onix_dl_counted_v1';
@@ -453,7 +453,7 @@
       summary: 'Your own GPU renders every frame cleanly inside a play-only fullscreen Windows app. 5 profiles share 1 cached download, saving massive disk space with zero monthly subscription.',
       metrics: [
         { label: 'Monthly Price', val: '$0 / mo', note: 'No rented cloud GPUs', hi: true },
-        { label: 'Game Library', val: '54 Games', note: 'Aligned series & live tags', hi: true },
+        { label: 'Game Library', val: '55 Games', note: 'Aligned series & live tags', hi: true },
         { label: 'Storage Strategy', val: 'Shared Cache', note: 'Safe in %LOCALAPPDATA%' },
       ],
     },
@@ -554,9 +554,19 @@
       const res = await fetch(RELEASE_API, { cache: 'no-store' });
       if (!res.ok) return;
       const data = await res.json();
-      const exe = (data.assets || []).find((a) => /Onix-Arcade-Setup\.exe/i.test(a.name || '')) || (data.assets || [])[0];
-      if (exe && typeof exe.download_count === 'number') {
-        const liveTotal = PRIOR_DOWNLOADS_OFFSET + exe.download_count;
+      const releases = Array.isArray(data) ? data : [data];
+      let totalFromApi = 0;
+      let foundAny = false;
+      for (const rel of releases) {
+        for (const a of (rel?.assets || [])) {
+          if (/Onix-Arcade-Setup.*\.exe/i.test(a?.name || '') && typeof a.download_count === 'number') {
+            totalFromApi += a.download_count;
+            foundAny = true;
+          }
+        }
+      }
+      if (foundAny) {
+        const liveTotal = PRIOR_DOWNLOADS_OFFSET + totalFromApi;
         const bumped = sessionStorage.getItem(SESSION_DL_KEY) === '1' ? 1 : 0;
         dlCount = Math.max(liveTotal, (dlCount || 0) >= liveTotal ? liveTotal + bumped : liveTotal);
         try { localStorage.setItem(CACHE_DL_KEY, String(dlCount)); } catch {}
