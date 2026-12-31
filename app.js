@@ -509,6 +509,8 @@
 
   const FAQS = [
     ['Why is Onix-Arcade completely free?', 'Your own PC renders every frame — we don’t rent expensive cloud GPUs to bill you monthly for.'],
+    ['Does Onix-Arcade work on potato / low-end PCs?', 'Yes. Onix-Arcade detects your CPU, GPU, and RAM once and picks Eco, High, or Ultra settings automatically, with resolution scaling (720p down to 480p), Best Performing badges, and high-performance GPU pinning.'],
+    ['Is Onix-Arcade a free cloud gaming alternative?', 'Yes. Unlike paid cloud gaming services with wait queues, time limits, and compressed video streams, Onix-Arcade renders games directly on your Windows PC for $0/month with zero queues.'],
     ['Do 5 profiles take 5× the disk space?', 'No. All 5 profiles share 1 cached game download per title while swapping per-profile IndexedDB, localStorage, and cookie saves automatically.'],
     ['Can I move my game saves to another PC?', 'Yes. Export a checksum-verified .onixsave file from Profile Settings and import it into any profile on any Windows PC.'],
     ['Why does Windows show a blue SmartScreen screen?', 'Independent apps without a paid code-signing certificate trigger SmartScreen. Click "More info" → "Run anyway" to install. Windows Defender scans clean with 0 threats.'],
