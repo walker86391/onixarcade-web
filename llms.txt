@@ -1,0 +1,13 @@
+# Onix-Arcade
+
+> Free Windows 10/11 desktop game launcher featuring classic, indie, and 3D WebGPU/WASM games in play-only fullscreen with zero subscriptions, 5 profiles per login, controller support, live leaderboard, and built-in auto-updates.
+
+## Key Pages
+- [Home](https://onixarcade.vercel.app/): Overview, live showcase, download counter, and FAQ.
+- [Full Games Directory](https://onixarcade.vercel.app/games): Complete crawlable catalog of all 68 listed games with online/offline/multiplayer tags.
+- [Low-End & Potato PC Guide](https://onixarcade.vercel.app/low-end-pc-games): Why Onix-Arcade runs smoothly on integrated graphics and student laptops.
+- [Free Cloud Gaming Alternative](https://onixarcade.vercel.app/free-cloud-gaming-alternative): Side-by-side comparison vs paid cloud rental services.
+
+## Download
+- [Latest Windows Installer (GitHub Releases)](https://github.com/walker86391/onix-arcade-releases/releases/latest/download/Onix-Arcade-Setup.exe)
+- [Release Notes & SHA-256 Checksums](https://github.com/walker86391/onix-arcade-releases/releases/latest)
