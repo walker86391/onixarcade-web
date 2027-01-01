@@ -13,24 +13,24 @@
     <meta property="og:site_name" content="ONIX-ARCADE" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://onixarcade.vercel.app/playnite-alternative" />
-    <meta property="og:title" content="Best Free Playnite &amp; LaunchBox Alternative — Onix-Arcade" />
-    <meta property="og:description" content="Zero setup library of 68 organized games, 5 profiles, live leaderboard, and built-in auto-updates on Windows 10/11." />
+    <meta property="og:title" content="Free Playnite &amp; LaunchBox Alternative — Onix-Arcade" />
+    <meta property="og:description" content="Compare Onix-Arcade vs Playnite, LaunchBox, Heroic &amp; GOG Galaxy: 68 ready-to-play games, 5 profiles, auto GPU tuning &amp; leaderboard." />
     <meta property="og:image" content="https://onixarcade.vercel.app/assets/games/hero-keyart.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Free Playnite Alternative for Low-End Windows PCs — Onix-Arcade" />
-    <meta name="twitter:description" content="68 pre-organized games, controller support, 5 profiles, and auto GPU tuning with zero store configuration." />
+    <meta name="twitter:title" content="Free Playnite &amp; LaunchBox Alternative — Onix-Arcade" />
+    <meta name="twitter:description" content="Compare Onix-Arcade vs Playnite, LaunchBox, Heroic &amp; GOG Galaxy: 68 ready-to-play games, 5 profiles, auto GPU tuning &amp; leaderboard." />
     <meta name="twitter:image" content="https://onixarcade.vercel.app/assets/games/hero-keyart.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://onixarcade.vercel.app/playnite-alternative","name":"Best Free Playnite & LaunchBox Alternative — Onix-Arcade","isPartOf":{"@id":"https://onixarcade.vercel.app/#website"},"about":{"@id":"https://onixarcade.vercel.app/#app"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://onixarcade.vercel.app/playnite-alternative","name":"Free Playnite & LaunchBox Alternative — Onix-Arcade","isPartOf":{"@id":"https://onixarcade.vercel.app/#website"},"about":{"@id":"https://onixarcade.vercel.app/#app"}}</script>
     <style>
   :root { --bg:#05070b; --card:#0d1118; --line:#1f2735; --ink:#f3f4f6; --muted:#a1a8b5; --accent:#a3e635; --display:"Big Shoulders Display",sans-serif; --body:"DM Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",monospace; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--body); line-height:1.6; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .wrap { max-width: 1020px; margin: 0 auto; padding: 34px 22px 84px; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 34px 22px 84px; }
   .top { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:24px; border-bottom:1px solid var(--line); }
   .brand { display:flex; align-items:center; gap:10px; color:var(--ink); font-family:var(--display); font-size:24px; letter-spacing:0.06em; font-weight:800; }
   .brand img { width:30px; height:30px; border-radius:6px; }
@@ -42,15 +42,19 @@
   .hero img { width:100%; border-radius:14px; border:1px solid var(--line); aspect-ratio:16/9; object-fit:cover; background:#0b0f17; }
   h1 { margin:10px 0 12px; font-family:var(--display); font-size:clamp(40px,6vw,64px); line-height:0.96; text-transform:uppercase; }
   h2 { margin:42px 0 12px; font-family:var(--display); font-size:clamp(28px,4vw,38px); text-transform:uppercase; }
+  h3 { margin:0; font-family:var(--display); font-size:22px; letter-spacing:0.02em; color:#fff; }
   .eyebrow { display:inline-block; font-family:var(--mono); font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); }
-  .lead { color:#d1d5db; font-size:16px; margin:0 0 16px; }
+  .lead { color:#d1d5db; font-size:16px; margin:0 0 16px; max-width:760px; }
   .tags { display:flex; flex-wrap:wrap; gap:7px; margin:12px 0 20px; }
-  .pill { font-family:var(--mono); font-size:11px; padding:4px 10px; border-radius:999px; border:1px solid var(--line); background:#111722; color:#e5e7eb; }
+  .pill { font-family:var(--mono); font-size:10.5px; padding:4px 9px; border-radius:999px; border:1px solid var(--line); background:#111722; color:#e5e7eb; }
   .pill.hi { border-color:rgba(163,230,53,.45); color:var(--accent); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; margin-top:14px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; margin-top:14px; }
+  .card, .game-item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
   .card strong { display:block; color:#fff; font-size:15px; margin-bottom:4px; }
-  .card p { margin:0; color:var(--muted); font-size:13.5px; }
+  .card p, .game-item p { margin:0; color:var(--muted); font-size:13.5px; }
+  .game-item p { margin:6px 0 10px; }
+  .meta-top { display:flex; align-items:baseline; gap:8px; }
+  .num { font-family:var(--mono); font-size:11.5px; color:var(--accent); }
   .related { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
   .rel-link { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:8px 14px; font-size:13px; color:#f3f4f6; }
   .rel-link:hover { border-color:var(--accent); text-decoration:none; }
@@ -71,13 +75,10 @@
       <div class="crumb"><a href="/">Home</a> / Playnite Alternative</div>
       <span class="eyebrow" style="margin-top:24px;">Windows Game Launcher Comparison</span>
       <h1>The Plug-and-Play Playnite Alternative.</h1>
-      <p class="lead">Playnite and LaunchBox are great if you already own a big local library and want to spend hours configuring scrapers, emulators, and store plugins. <strong>Onix-Arcade</strong> is built for players who want to install once and jump straight into <strong>68 curated classic and 3D games</strong> with zero setup.</p>
-
+      <p class="lead">Playnite, Heroic, GOG Galaxy, and LaunchBox are great if you already own a huge local library and want to configure plugins or emulators. <strong>Onix-Arcade</strong> lets you install once and jump straight into <strong>68 curated classic and 3D games</strong> with zero setup.</p>
       <h2>Onix-Arcade vs Playnite vs LaunchBox vs Heroic</h2>
       <table>
-        <thead>
-          <tr><th>Feature</th><th>Onix-Arcade</th><th>Playnite / Heroic / GOG Galaxy</th><th>LaunchBox</th></tr>
-        </thead>
+        <thead><tr><th>Feature</th><th>Onix-Arcade</th><th>Playnite / Heroic / GOG Galaxy</th><th>LaunchBox</th></tr></thead>
         <tbody>
           <tr><td>Games Ready on Install</td><td class="hi-cell">68 curated titles</td><td>0 (connect existing stores)</td><td>0 (bring your own)</td></tr>
           <tr><td>Auto Hardware Tuning</td><td class="hi-cell">Eco / High / Ultra + GPU pin</td><td>Manual per game</td><td>Manual per emulator</td></tr>
@@ -87,17 +88,12 @@
           <tr><td>Price</td><td class="hi-cell">$0 Free Forever</td><td>Free</td><td>Free / Paid Big Box</td></tr>
         </tbody>
       </table>
-
-      <h2>Who Should Pick Onix-Arcade?</h2>
-      <div class="grid">
-        <div class="card"><strong>Students &amp; Laptop Gamers</strong><p>Fast startup on integrated graphics or budget laptops without 100 GB Steam installs.</p></div>
-        <div class="card"><strong>Shared Family PCs</strong><p>Create up to 5 separate profiles on one login, each with their own favourites and local saves.</p></div>
-        <div class="card"><strong>Controller Players</strong><p>Xbox, PS4 DualShock 4, and PS5 DualSense work right out of the box with radial deadzone tuning.</p></div>
-      </div>
-
       <h2>Explore Featured Games</h2>
       <div class="related">
         <a class="rel-link" href="/games/gta-5-enhanced">GRAND THEFT AUTO V: ENHANCED</a>
+        <a class="rel-link" href="/games/gta-3">GRAND THEFT AUTO III</a>
+        <a class="rel-link" href="/games/gta-vice-city">GRAND THEFT AUTO: VICE CITY</a>
+        <a class="rel-link" href="/games/gta-san-andreas">GTA: SAN ANDREAS</a>
         <a class="rel-link" href="/games/gta-4">GRAND THEFT AUTO IV</a>
         <a class="rel-link" href="/games/red-dead-redemption">RED DEAD REDEMPTION</a>
         <a class="rel-link" href="/games/bully">BULLY: CANIS CANEM EDIT</a>
@@ -105,19 +101,19 @@
         <a class="rel-link" href="/games/nfs-most-wanted">NFS: MOST WANTED</a>
         <a class="rel-link" href="/games/midnight-club-2">MIDNIGHT CLUB II</a>
         <a class="rel-link" href="/games/burnout-3-takedown">BURNOUT 3: TAKEDOWN</a>
-        <a class="rel-link" href="/games/halo-combat-evolved">HALO: COMBAT EVOLVED</a>
-        <a class="rel-link" href="/games/tekken-dark-resurrection">TEKKEN: DARK RESURRECTION</a>
-        <a class="rel-link" href="/games/dragon-ball-z-budokai-2">DRAGON BALL Z: BUDOKAI 2</a>
-        <a class="rel-link" href="/games/rocket-league">ROCKET LEAGUE</a>
+        <a class="rel-link" href="/games/forza-horizon-2">FORZA HORIZON 2</a>
       </div>
       <footer class="foot">
         <span>Onix-Arcade © 2026 walker86391 · Free Windows 10/11 Launcher</span>
-        <span style="display:flex;gap:16px;flex-wrap:wrap;">
+        <span style="display:flex;gap:14px;flex-wrap:wrap;">
           <a href="/">Home</a>
           <a href="/games">All 68 Games</a>
+          <a href="/offline-pc-games">Offline Games</a>
+          <a href="/multiplayer-pc-games">Multiplayer</a>
+          <a href="/controller-supported-pc-games">Controller Support</a>
           <a href="/playnite-alternative">Playnite Alternative</a>
-          <a href="/low-end-pc-games">Low-End PC Games</a>
-          <a href="/free-cloud-gaming-alternative">Cloud Gaming Alternative</a>
+          <a href="/low-end-pc-games">Low-End PC</a>
+          <a href="/free-cloud-gaming-alternative">Cloud Alternative</a>
         </span>
       </footer>
     </main>

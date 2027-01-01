@@ -2,15 +2,21 @@
 
 > Free Windows 10/11 desktop game launcher featuring classic, indie, and 3D WebGPU/WASM games in play-only fullscreen with zero subscriptions, 5 profiles per login, controller support, live leaderboard, and built-in auto-updates.
 
-## Key Pages
+## Key Guides & Hubs
 - [Home](https://onixarcade.vercel.app/): Overview, live showcase, download counter, and FAQ.
 - [Full Games Directory](https://onixarcade.vercel.app/games): Complete crawlable catalog of all 68 listed games.
-- [Playnite & LaunchBox Alternative](https://onixarcade.vercel.app/playnite-alternative): Comparison against Playnite and LaunchBox.
-- [Low-End & Potato PC Guide](https://onixarcade.vercel.app/low-end-pc-games): Why Onix-Arcade runs smoothly on everyday Windows laptops.
-- [Free Cloud Gaming Alternative](https://onixarcade.vercel.app/free-cloud-gaming-alternative): Side-by-side comparison vs paid cloud rental services.
+- [Offline PC Games](https://onixarcade.vercel.app/offline-pc-games): Offline-ready picks with zero Wi-Fi required.
+- [Multiplayer PC Games](https://onixarcade.vercel.app/multiplayer-pc-games): All online and local multiplayer titles.
+- [Controller-Supported Games](https://onixarcade.vercel.app/controller-supported-pc-games): Xbox, PS4 DualShock 4, and PS5 DualSense setup.
+- [Playnite & LaunchBox Alternative](https://onixarcade.vercel.app/playnite-alternative): Comparison against Playnite, Heroic, GOG Galaxy, and LaunchBox.
+- [Low-End & Potato PC Guide](https://onixarcade.vercel.app/low-end-pc-games): Auto Eco/High/Ultra GPU tuning for everyday laptops.
+- [Free Cloud Gaming Alternative](https://onixarcade.vercel.app/free-cloud-gaming-alternative): Side-by-side comparison vs paid cloud rentals.
 
-## Popular Game Pages
+## Featured Game Pages (24)
 - [GRAND THEFT AUTO V: ENHANCED](https://onixarcade.vercel.app/games/gta-5-enhanced)
+- [GRAND THEFT AUTO III](https://onixarcade.vercel.app/games/gta-3)
+- [GRAND THEFT AUTO: VICE CITY](https://onixarcade.vercel.app/games/gta-vice-city)
+- [GTA: SAN ANDREAS](https://onixarcade.vercel.app/games/gta-san-andreas)
 - [GRAND THEFT AUTO IV](https://onixarcade.vercel.app/games/gta-4)
 - [RED DEAD REDEMPTION](https://onixarcade.vercel.app/games/red-dead-redemption)
 - [BULLY: CANIS CANEM EDIT](https://onixarcade.vercel.app/games/bully)
@@ -18,10 +24,19 @@
 - [NFS: MOST WANTED](https://onixarcade.vercel.app/games/nfs-most-wanted)
 - [MIDNIGHT CLUB II](https://onixarcade.vercel.app/games/midnight-club-2)
 - [BURNOUT 3: TAKEDOWN](https://onixarcade.vercel.app/games/burnout-3-takedown)
+- [FORZA HORIZON 2](https://onixarcade.vercel.app/games/forza-horizon-2)
+- [GRAN TURISMO 3](https://onixarcade.vercel.app/games/gran-turismo-3)
 - [HALO: COMBAT EVOLVED](https://onixarcade.vercel.app/games/halo-combat-evolved)
+- [GOD OF WAR](https://onixarcade.vercel.app/games/god-of-war)
+- [TOMB RAIDER: LEGEND](https://onixarcade.vercel.app/games/tomb-raider)
+- [RESIDENT EVIL 4](https://onixarcade.vercel.app/games/resident-evil-4)
 - [TEKKEN: DARK RESURRECTION](https://onixarcade.vercel.app/games/tekken-dark-resurrection)
 - [DRAGON BALL Z: BUDOKAI 2](https://onixarcade.vercel.app/games/dragon-ball-z-budokai-2)
+- [MINECRAFT](https://onixarcade.vercel.app/games/minecraft)
 - [ROCKET LEAGUE](https://onixarcade.vercel.app/games/rocket-league)
+- [AMONG US](https://onixarcade.vercel.app/games/among-us)
+- [HOLLOW KNIGHT](https://onixarcade.vercel.app/games/hollow-knight)
+- [BALLANCE](https://onixarcade.vercel.app/games/ballance)
 
 ## Download
 - [Latest Windows Installer (GitHub Releases)](https://github.com/walker86391/onix-arcade-releases/releases/latest/download/Onix-Arcade-Setup.exe)
